@@ -283,6 +283,14 @@ input:focus,select:focus{outline:0;border-color:var(--accent)}
 @media (max-width:420px){.nav .btn.sm{padding:0 13px;font-size:13px}.actions .btn{flex:1 1 100%}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
 </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KH9SHLZT12"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KH9SHLZT12');
+</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 120 120"><rect width="120" height="120" rx="28" fill="#0e1216"/><g transform="rotate(35 60 60)" stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><ellipse cx="60" cy="39" rx="23" ry="29" stroke-width="4.5"/><path d="M45 61 L57 80 H63 L75 61 M57 80 V104 H63 V80" stroke-width="4.5"/><path stroke-width="1.5" opacity=".9" d="M46 18V60 M53 12V66 M60 11V67 M67 12V66 M74 18V60 M40 25H80 M38 32H82 M38 39H82 M38 46H82 M40 53H80 M46 60H74"/></g><g fill="none" stroke="var(--accent)" stroke-width="1.8"><path d="M17 35V23H29 M91 77H103V65"/></g><g fill="var(--accent)"><circle cx="17" cy="35" r="3"/><circle cx="29" cy="23" r="3"/><circle cx="91" cy="77" r="3"/><circle cx="103" cy="65" r="3"/></g></symbol></svg>
@@ -549,12 +557,13 @@ function currency(u){
   $('saving').textContent=u?'Approx. $7.50/month · Save 50%':'Approx. ₹417/month · Save 54%';
 }
 function openBeta(role='Player',plan='Beta access'){
+  if(typeof gtag==='function')gtag('event','beta_request_click',{plan:plan,role:role});
   $('role').value=role;$('plan').value=plan;$('formStatus').textContent=IDLE;beta.showModal();
 }
 function legal(t){
   $('legalTitle').textContent=t==='privacy'?'Privacy notice — pre-launch':'Terms — pre-launch';
   $('legalBody').innerHTML=t==='privacy'
-    ?'<p>This landing page does not upload swing videos, store form entries, or use analytics cookies. The early-access form prepares a message on your device; you choose whether to send it through email or WhatsApp.</p><p>When you send a message, your name, email and preferences are shared with the RacketAI team for beta coordination. Email and WhatsApp process messages under their own policies. Contact us to request access or deletion of your submitted details.</p><p>The Android app is designed for on-device swing analysis. A complete app privacy policy will be provided before public release.</p><p>Contact: <a href="mailto:'+EMAIL+'">'+EMAIL+'</a>.</p>'
+    ?'<p>This landing page uses Google Analytics to measure aggregate traffic; it does not upload swing videos or store form entries on a server. The early-access form prepares a message on your device; you choose whether to send it through email or WhatsApp.</p><p>When you send a message, your name, email and preferences are shared with the RacketAI team for beta coordination. Email and WhatsApp process messages under their own policies. Contact us to request access or deletion of your submitted details.</p><p>The Android app is designed for on-device swing analysis. A complete app privacy policy will be provided before public release.</p><p>Contact: <a href="mailto:'+EMAIL+'">'+EMAIL+'</a>.</p>'
     :'<p>This is a pre-launch website. The demo is illustrative and does not analyze videos. Features, availability, pricing and trial terms may change before release.</p><p>RacketAI provides training assistance, not professional medical advice or guaranteed technique assessment. Use feedback alongside qualified coaching where appropriate.</p><p>No purchases are processed on this site. Beta access is subject to availability and confirmation. Final subscription and app terms will be provided at release.</p>';
   legalDialog.showModal();
 }
@@ -565,12 +574,14 @@ $$('[data-phase]').forEach(b=>b.addEventListener('click',()=>setPhase(+b.dataset
 $$('[data-try]').forEach(b=>b.addEventListener('click',()=>{setSport(b.dataset.try);$('demo').scrollIntoView()}));
 $$('[data-legal]').forEach(b=>b.addEventListener('click',()=>legal(b.dataset.legal)));
 $$('[data-close]').forEach(b=>b.addEventListener('click',()=>b.closest('dialog').close()));
-$('inr').addEventListener('click',()=>currency(false));$('usd').addEventListener('click',()=>currency(true));
+$('inr').addEventListener('click',()=>{currency(false);if(typeof gtag==='function')gtag('event','currency_switch',{currency:'INR'})});$('usd').addEventListener('click',()=>{currency(true);if(typeof gtag==='function')gtag('event','currency_switch',{currency:'USD'})});
 
 $('betaForm').addEventListener('submit',e=>{
   e.preventDefault();
   const msg='Hello RacketAI team,\nI would like to request beta access.\nName: '+$('name').value.trim()+'\nEmail: '+$('email').value.trim()+'\nRole: '+$('role').value+'\nSport: '+$('sport').value+'\nPlan: '+$('plan').value;
-  if((e.submitter&&e.submitter.value)==='wa')window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank','noopener');
+  const ch=(e.submitter&&e.submitter.value)==='wa'?'whatsapp':'email';
+  if(typeof gtag==='function')gtag('event','beta_channel_click',{channel:ch,plan:$('plan').value,sport:$('sport').value});
+  if(ch==='whatsapp')window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank','noopener');
   else window.open('mailto:'+EMAIL+'?subject='+encodeURIComponent('RacketAI beta access')+'&body='+encodeURIComponent(msg),'_self');
   $('formStatus').textContent='Your message is prepared. Please send it in your chosen app to complete the request. No registration has been confirmed yet.';
 });
