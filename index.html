@@ -4,21 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#07090b">
-<title>RacketAI (Racket AI) — Private On-Device Tennis &amp; Padel Swing Analyzer</title>
+<title>RacketAI | Tennis &amp; Padel Swing Analysis for Android</title>
 <meta name="description" content="RacketAI (Racket AI) is a private, 100% on-device AI tennis and padel swing analyzer for Android. Get biomechanics scores, skeleton tracking, and targeted practice drills.">
 <meta name="robots" content="index, follow">
 <meta name="author" content="RacketAI">
- <link rel="canonical" href="https://racketai.in/">
+<link rel="canonical" href="https://racketai.in/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="RacketAI">
- <meta property="og:url" content="https://racketai.in/">
-<meta property="og:title" content="RacketAI (Racket AI) — Every swing. Smarter.">
+<meta property="og:url" content="https://racketai.in/">
+<meta property="og:title" content="RacketAI | Analyze your tennis or padel swing">
 <meta property="og:description" content="Private, 100% on-device AI tennis and padel swing analysis for Android. Record, analyze, and improve with targeted drills.">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="RacketAI (Racket AI) — Every swing. Smarter.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="RacketAI | Analyze your tennis or padel swing">
 <meta name="twitter:description" content="Private, 100% on-device AI tennis and padel swing analysis for Android.">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"RacketAI","alternateName":["Racket AI","RacketAI App"],"url":"https://racketai.in/"},{"@type":"SoftwareApplication","name":"RacketAI","alternateName":"Racket AI","applicationCategory":"SportsApplication","operatingSystem":"Android","url":"https://racketai.in/","description":"100% on-device AI tennis and padel swing analyzer for Android with 33-landmark pose tracking, 4-phase swing breakdown, and targeted drills.","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}}]}
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"RacketAI","alternateName":["Racket AI","RacketAI App"],"url":"https://racketai.in/"},{"@type":"SoftwareApplication","name":"RacketAI","alternateName":"Racket AI","applicationCategory":"SportsApplication","operatingSystem":"Android","url":"https://racketai.in/","installUrl":"https://play.google.com/store/apps/details?id=app.rork.irdmg9n5cqrabs9e889wg","downloadUrl":"https://play.google.com/store/apps/details?id=app.rork.irdmg9n5cqrabs9e889wg","description":"100% on-device AI tennis and padel swing analyzer for Android with 33-landmark pose tracking, 4-phase swing breakdown, and targeted drills.","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}}]}
 </script>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2228%22%20fill%3D%22%230e1216%22%2F%3E%3Cg%20transform%3D%22rotate%2835%2060%2060%29%22%20stroke%3D%22%23ccff00%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20fill%3D%22none%22%3E%3Cellipse%20cx%3D%2260%22%20cy%3D%2239%22%20rx%3D%2223%22%20ry%3D%2229%22%20stroke-width%3D%224.5%22%2F%3E%3Cpath%20d%3D%22M45%2061%20L57%2080%20H63%20L75%2061%20M57%2080%20V104%20H63%20V80%22%20stroke-width%3D%224.5%22%2F%3E%3Cpath%20stroke-width%3D%221.5%22%20opacity%3D%22.9%22%20d%3D%22M46%2018V60%20M53%2012V66%20M60%2011V67%20M67%2012V66%20M74%2018V60%20M40%2025H80%20M38%2032H82%20M38%2039H82%20M38%2046H82%20M40%2053H80%20M46%2060H74%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23ccff00%22%20stroke-width%3D%221.8%22%3E%3Cpath%20d%3D%22M17%2035V23H29%20M91%2077H103V65%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23ccff00%22%3E%3Ccircle%20cx%3D%2217%22%20cy%3D%2235%22%20r%3D%223%22%2F%3E%3Ccircle%20cx%3D%2229%22%20cy%3D%2223%22%20r%3D%223%22%2F%3E%3Ccircle%20cx%3D%2291%22%20cy%3D%2277%22%20r%3D%223%22%2F%3E%3Ccircle%20cx%3D%22103%22%20cy%3D%2265%22%20r%3D%223%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
 <style>
@@ -282,14 +282,73 @@ input:focus,select:focus{outline:0;border-color:var(--accent)}
 }
 @media (max-width:420px){.nav .btn.sm{padding:0 13px;font-size:13px}.actions .btn{flex:1 1 100%}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
+
+.play-ico{display:inline-block;vertical-align:middle}
+.play-badge{display:inline-flex;align-items:center;gap:10px;padding:10px 18px;border-radius:12px;background:#10151b;border:1px solid rgba(255,255,255,.16);color:#f4f6f8;text-decoration:none;transition:transform .18s ease,border-color .18s ease,background .18s ease}
+.play-badge:hover{transform:translateY(-1px);border-color:var(--accent);background:#151c24}
+.play-badge .pb-txt{display:flex;flex-direction:column;line-height:1.1;text-align:left}
+.play-badge .pb-top{font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-family:var(--mono)}
+.play-badge .pb-main{font-size:15px;font-weight:600;color:#fff}
+:root{--sans:system-ui,-apple-system,"Segoe UI",Arial,"Liberation Sans",sans-serif;--muted:#adb7c0}
+.hero{padding-top:0;background:radial-gradient(ellipse at 74% 40%,#14313966,transparent 48%)}
+.hero-grid{align-items:center}
+.hero-copy{padding:42px 0 20px;min-width:0}
+.hero h1{font-size:clamp(46px,14.8vw,100px);font-weight:750;line-height:.99;margin:20px 0}
+.hero h1 span{white-space:nowrap}
+.hero-copy>p{max-width:480px;line-height:1.55}
+.hero-art{width:min(100%,405px);margin:0 auto;min-width:0}
+.phone{aspect-ratio:auto;height:0;padding-top:133%;background-position:95% 50%;background-size:265% auto}
+.art-tag{bottom:11%;left:1%;padding:5px 10px;background:#080f13e8}
+.art-tag.r{top:22%;right:1%}
+.play-badge{border-color:#73803b;background:#13190c;box-shadow:0 6px 28px #beff0012}
+.play-badge .pb-main{font-size:18px}
+#scan{display:none}
+.stats{background:#0d1215;border-top:1px solid var(--line)}
+.stat strong{font:600 clamp(24px,3vw,38px)/1 var(--sans)}
+.stat .label{letter-spacing:.08em;line-height:1.5}
+#cue{padding:14px 18px;font-size:15px;min-height:74px;color:var(--text);border-top:1px solid var(--line)}
+.stage svg{max-height:460px}
+.stage{background:radial-gradient(ellipse at bottom,#1b292e,transparent 70%),linear-gradient(#ffffff09 1px,transparent 1px) 0 0/36px 36px,linear-gradient(90deg,#ffffff09 1px,transparent 1px) 0 0/36px 36px}
+.stage .label,.stage .time{letter-spacing:0}
+.sport{padding-top:122px}.sport::after{font-size:clamp(54px,10vw,96px);pointer-events:none}
+.price-card .btn,.form-actions .btn{white-space:normal;padding:10px;text-align:center}
+.field,.row>*{min-width:0}.row{grid-template-columns:repeat(2,minmax(0,1fr))}
+dialog{max-height:90vh;max-height:90dvh}
+.btn{white-space:normal;text-align:center}
+.form-actions{grid-template-columns:1fr}
+.card,.panel{background:linear-gradient(150deg,#161e24,#0d1115 68%);box-shadow:inset 0 1px #ffffff09}
+@media(min-width:960px){
+.hero-grid{display:grid;grid-template-columns:53% 47%;gap:0}
+.hero h1{font-size:min(8.5vw,102px)}
+.hero-art{width:100%;max-width:465px}
+.hero-copy{padding:52px 0}
+#scan{display:inline-flex;align-items:center;margin-top:26px;color:var(--muted);font-size:14px}#scan svg{margin-right:10px;color:var(--accent)}#scan:hover{color:white}
+}
+@media(max-width:959px){.hero-grid{text-align:center}.hero-copy>p{margin:auto}.trust,.actions{justify-content:center}.hero-art{max-width:360px}.hero h1{font-size:min(15vw,90px)}}
+@media(max-width:840px){.grid3{grid-template-columns:1fr}.section{padding:60px 0}.head{margin-bottom:25px}.step .num{font-size:38px;margin-bottom:20px}}
+@media(max-width:540px){.hero-copy{padding:32px 0 0}.hero-copy>p{font-size:16px}.hero .actions{margin-top:20px}.hero .actions>*{flex:0 1 auto;font-size:13px;padding:9px 12px}.hero .trust{display:none}.hero .pill .label{font-size:10px}.hero-art{max-width:310px}.nav-in{gap:5px}.nav-in .brand{font-size:17px;gap:3px}.nav-in .btn.sm{padding:0 9px}.stat{padding:20px 14px}.stat .label{font-size:10px}.art-tag .label{font-size:9px}.hero .pb-main{font-size:16px}.head p{font-size:16px}.seg button{padding:10px 14px}.score{gap:12px}.score p{font-size:12px}.ring{width:84px;height:84px}.metrics div{padding:13px}.metrics .label{font-size:10px}.stage .time{font-size:10px}.hero .play-badge{gap:6px}}
+@media(max-width:365px){.hero .actions>*{flex:1 0 100%;justify-content:center}.nav-in .play-ico{display:none}.nav-in{padding:0 10px}}
+@supports not (aspect-ratio:1){.links a,.actions>*,.foot-links>*{margin:6px}.trust li{margin-right:12px}.dot,.trust li:before,.play-ico,.brand svg{margin-right:7px}.nav-actions .btn{margin-right:6px}.head p,.price-card li{margin-top:14px}.hero-art{width:100%}}
+@media(max-width:540px){.hero .trust{display:flex;justify-content:center;margin-top:12px}.hero .trust li{display:none}.hero .trust li:last-child{display:flex;font-size:13px;margin:0}.hero .trust li:last-child:before{display:none}}
+@media(min-width:960px){.hero h1{font-size:min(8vw,96px)}}
+@media(max-width:959px){.hero h1{font-size:min(14vw,90px)}}
+@media(max-width:540px){.hero .trust li:last-child:after{content:" · On-device analysis";white-space:pre}.hero .trust li:last-child{gap:0}}
 </style>
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-KH9SHLZT12"></script>
+
 <script>
+  if(['racketai.in','www.racketai.in'].includes(location.hostname)){
+  const tag=document.createElement('script');tag.async=true;tag.src='https://www.googletagmanager.com/gtag/js?id=G-KH9SHLZT12';document.head.appendChild(tag);
+  }
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', 'G-KH9SHLZT12');
+  gtag('config','G-KH9SHLZT12',{allow_google_signals:false,allow_ad_personalization_signals:false});
+  document.addEventListener('click',function(e){
+    const a=e.target.closest('a[href^="https://play.google.com/"]');
+    if(a){const place=a.closest('section,header,footer,dialog');
+      gtag('event','play_store_click',{placement:place.id||place.className||place.tagName,plan:a.closest('article')?.querySelector('h3')?.textContent||'general'});}
+  });
 </script>
 </head>
 <body>
@@ -302,7 +361,7 @@ input:focus,select:focus{outline:0;border-color:var(--accent)}
       <a href="#demo">Swing lab</a><a href="#how">How it works</a><a href="#coaches">For coaches</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
     </nav>
     <div class="nav-actions">
-      <button class="btn sm" data-beta>Get early access</button>
+      <a class="btn sm" href="https://play.google.com/store/apps/details?id=app.rork.irdmg9n5cqrabs9e889wg" target="_blank" rel="noopener" style="gap:8px"><svg class="play-ico" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" style="flex:0 0 auto"><path fill="currentColor" d="M3.6 2.1c-.3.3-.5.8-.5 1.4v17c0 .6.2 1.1.5 1.4l.1.1 9.5-9.5v-.2L3.7 2.0l-.1.1zm12.8 13.5l-3.2-3.2v-.2l3.2-3.2.1.1 3.8 2.1c1.1.6 1.1 1.6 0 2.2l-3.8 2.2h-.1zm.1-.1L13.2 12.2 3.6 21.8c.4.4 1 .4 1.7.1l11.2-6.4zm0-6.6L5.3 2.5c-.7-.4-1.3-.3-1.7.1l9.6 9.6 3.3-3.3z"/></svg><span>Google Play</span></a>
       <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navlinks"><span></span><b class="sr-only">Menu</b></button>
     </div>
   </div>
@@ -312,22 +371,23 @@ input:focus,select:focus{outline:0;border-color:var(--accent)}
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <div class="pill"><i class="dot"></i><span class="label">Tennis + Padel <b>/ Android beta</b></span></div>
+      <div class="pill"><i class="dot"></i><span class="label">Tennis + Padel <b> / Android</b></span></div>
       <h1><span>Every swing.</span><span class="accent">Smarter.</span></h1>
-      <p>Record or import your swing. Understand your technique. Get targeted practice drills with AI-powered analysis, right on your Android phone.</p>
+      <p>Record a tennis or padel swing on Android. See how you move through four phases, get a score out of 10 and take a five-minute drill back to court.</p>
       <div class="actions">
-        <button class="btn" data-beta>Join the Android beta <span class="arr" aria-hidden="true">↗</span></button>
-        <a class="btn ghost" href="#demo">Explore a sample report</a>
+        <a class="play-badge" href="https://play.google.com/store/apps/details?id=app.rork.irdmg9n5cqrabs9e889wg" target="_blank" rel="noopener" aria-label="Get RacketAI on Google Play"><svg class="play-ico" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" style="flex:0 0 auto"><path fill="#00E676" d="M3.6 2.1c-.3.3-.5.8-.5 1.4v17c0 .6.2 1.1.5 1.4l.1.1 9.5-9.5v-.2L3.7 2.0l-.1.1z"/><path fill="#FFD600" d="M16.4 15.6l-3.2-3.2v-.2l3.2-3.2.1.1 3.8 2.1c1.1.6 1.1 1.6 0 2.2l-3.8 2.2h-.1z"/><path fill="#FF3D00" d="M16.5 15.5L13.2 12.2 3.6 21.8c.4.4 1 .4 1.7.1l11.2-6.4z"/><path fill="#00B0FF" d="M16.5 8.9L5.3 2.5c-.7-.4-1.3-.3-1.7.1l9.6 9.6 3.3-3.3z"/></svg><span class="pb-txt"><span class="pb-top">Get it on</span><span class="pb-main">Google Play</span></span></a>
+        <a class="btn ghost" href="#demo">Try the swing lab ↓</a>
       </div>
-      <ul class="trust"><li>Private by design</li><li>No extra court hardware</li><li>Early access</li></ul>
+      <ul class="trust"><li>On-device analysis</li><li>No extra court hardware</li><li>1 free scan daily</li></ul>
+      <button id="scan" aria-haspopup="dialog"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 1h5v5H1zM12 1h5v5h-5zM1 12h5v5H1zM11 10v4h5v3M10 17h2M16 10h2"/></svg>Scan to install on Android</button>
     </div>
     <div class="hero-art">
       <div class="phone" role="img" aria-label="RacketAI concept artwork: a phone showing a tennis player with pose-tracking overlay and a 7.6 swing score"></div>
       <div class="art-tag r"><span class="label"><b>33</b> landmarks</span></div>
-      <div class="art-tag"><span class="label">Product concept artwork</span></div>
+      <div class="art-tag"><span class="label">Concept preview</span></div>
     </div>
   </div>
-  <div class="ticker" aria-hidden="true"><div>
+  <div hidden class="ticker" aria-hidden="true"><div>
     <span>Turn</span><span>Record</span><span>Drive</span><span>Analyze</span><span>Impact</span><span>Improve</span><span>Finish</span><span>Repeat</span><span>Tennis</span><span>On-device</span><span>Padel</span><span>Private</span>
     <span>Turn</span><span>Record</span><span>Drive</span><span>Analyze</span><span>Impact</span><span>Improve</span><span>Finish</span><span>Repeat</span><span>Tennis</span><span>On-device</span><span>Padel</span><span>Private</span>
   </div></div>
@@ -343,7 +403,7 @@ input:focus,select:focus{outline:0;border-color:var(--accent)}
   <div class="wrap">
     <div class="head split rv">
       <div><span class="label"><b>01</b> / Swing lab</span><h2 style="margin-top:18px">See your swing<br><span class="accent">differently.</span></h2></div>
-      <p>Explore a sample report. Switch sports and select a swing phase to see the kind of feedback RacketAI is designed to provide.</p>
+      <p>Choose tennis or padel. Tap a phase to see the player’s position and a coaching cue for that moment.</p>
     </div>
     <div class="seg rv" role="group" aria-label="Sport">
       <button id="tennis" aria-pressed="true" data-sport="tennis">Tennis</button><button id="padel" aria-pressed="false" data-sport="padel">Padel</button>
@@ -353,9 +413,9 @@ input:focus,select:focus{outline:0;border-color:var(--accent)}
         <div class="viewer-top"><strong id="shot">Tennis forehand</strong><span class="label">Illustrative demo</span></div>
         <div class="stage">
           <span class="label"><b id="phaseLabel">IMPACT</b></span><span class="time" id="time">Impact · 1.96s</span>
-          <svg viewBox="90 -20 330 345" role="img" aria-label="Illustrative skeleton pose for the selected swing phase"><line x1="100" y1="302" x2="410" y2="302" stroke="var(--line-strong)"/><g id="pose"></g></svg>
+          <svg viewBox="70 -20 380 355" role="img" aria-label="Illustrative skeleton pose for the selected swing phase"><line x1="100" y1="302" x2="410" y2="302" stroke="var(--line-strong)"/><g id="pose"></g></svg>
         </div>
-        <div class="phases" role="group" aria-label="Swing phase">
+        <p id="cue" aria-live="polite"></p><div class="phases" role="group" aria-label="Swing phase">
           <button data-phase="0"><small>01</small>Turn</button><button data-phase="1"><small>02</small>Drive</button><button data-phase="2"><small>03</small>Impact</button><button data-phase="3"><small>04</small>Finish</button>
         </div>
       </div>
@@ -373,10 +433,10 @@ input:focus,select:focus{outline:0;border-color:var(--accent)}
         <div class="feedback" aria-live="polite">
           <span class="label"><b>Checkpoint feedback</b></span>
           <h3 id="feedbackTitle">Contact &amp; extension</h3>
-          <p id="feedback">The sample shows an extended hitting arm at contact. Work on consistent contact position.</p>
+          <p id="feedback">Watch the hitting arm extend as the racket meets the ball.</p>
         </div>
         <div class="drill"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span id="drill">Suggested drill: Wall Contact Drill · 5 min</span></div>
-        <button class="btn" data-beta>Request access to the app <span class="arr" aria-hidden="true">↗</span></button>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=app.rork.irdmg9n5cqrabs9e889wg" target="_blank" rel="noopener" style="gap:9px"><svg class="play-ico" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" style="flex:0 0 auto"><path fill="currentColor" d="M3.6 2.1c-.3.3-.5.8-.5 1.4v17c0 .6.2 1.1.5 1.4l.1.1 9.5-9.5v-.2L3.7 2.0l-.1.1zm12.8 13.5l-3.2-3.2v-.2l3.2-3.2.1.1 3.8 2.1c1.1.6 1.1 1.6 0 2.2l-3.8 2.2h-.1zm.1-.1L13.2 12.2 3.6 21.8c.4.4 1 .4 1.7.1l11.2-6.4zm0-6.6L5.3 2.5c-.7-.4-1.3-.3-1.7.1l9.6 9.6 3.3-3.3z"/></svg><span>Download on Google Play</span></a>
       </div>
     </div>
     <p class="note">This web demo uses predefined values and illustrative poses. It does not upload or analyze your video. Actual results depend on the shot, camera angle and tracking quality.</p>
@@ -402,7 +462,7 @@ input:focus,select:focus{outline:0;border-color:var(--accent)}
     <div class="head rv"><span class="label"><b>03</b> / Two sports</span><h2>Different games.<br><span class="accent">Dedicated feedback.</span></h2></div>
     <div class="grid2">
       <article class="sport rv" data-word="Tennis" style="--c:#ccff00"><span class="label">Tennis</span><h3>Build a more consistent swing.</h3><p>Explore preparation, shoulder turn, contact and follow-through for tennis strokes.</p><button data-try="tennis">Try the tennis sample →</button></article>
-      <article class="sport rv" data-word="Padel" style="--c:#3fe0ff"><span class="label">Padel</span><h3>Control. Placement. Recovery.</h3><p>Explore compact preparation and controlled contact for padel, including planned shot-specific feedback for bandeja and vibora.</p><button data-try="padel">Try the padel sample →</button></article>
+      <article class="sport rv" data-word="Padel" style="--c:#3fe0ff"><span class="label">Padel</span><h3>Control. Placement. Recovery.</h3><p>Explore compact preparation and controlled contact for padel, including shot-specific feedback for bandeja and vibora.</p><button data-try="padel">Try the padel sample →</button></article>
     </div>
   </div>
 </section>
@@ -415,8 +475,8 @@ input:focus,select:focus{outline:0;border-color:var(--accent)}
     </div>
     <div class="grid3">
       <article class="card rv"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div><h3>Privacy first</h3><p>Designed to process swing footage locally on supported Android devices.</p></article>
-      <article class="card rv"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M12 5v14M3 12h18M7 9v6M17 9v6"/></svg></div><h3>Real-court focus</h3><p>Primary-player tracking and challenging court conditions are areas of beta validation. Results may vary with lighting and obstructions.</p></article>
-      <article class="card rv"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></div><h3>Actionable feedback</h3><p>Phase-by-phase insights, angle estimates and separate tennis and padel practice logs are the intended experience.</p></article>
+      <article class="card rv"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M12 5v14M3 12h18M7 9v6M17 9v6"/></svg></div><h3>Real-court focus</h3><p>Designed for real-court play with on-device primary-player tracking. Results may vary with lighting, camera angle, and obstructions.</p></article>
+      <article class="card rv"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></div><h3>Actionable feedback</h3><p>Review estimated angles at each checkpoint and keep separate practice logs for tennis and padel.</p></article>
     </div>
     <div class="table-wrap rv" tabindex="0" role="region" aria-label="Comparison table">
       <table>
@@ -436,8 +496,8 @@ input:focus,select:focus{outline:0;border-color:var(--accent)}
   <div class="wrap">
     <div class="head rv"><span class="label"><b>05</b> / Players &amp; coaches</span><h2>Better practice,<br><span class="accent">together.</span></h2></div>
     <div class="grid2">
-      <article class="card rv"><span class="label"><b>For players</b></span><h3 style="font-size:28px;margin:18px 0 12px">Make every practice session count.</h3><p>Use swing feedback between lessons to focus your next session and discuss technique with your coach.</p><div class="actions"><button class="btn" data-beta>Request player access</button></div></article>
-      <article class="card rv"><span class="label"><b>For coaches &amp; academies</b></span><h3 style="font-size:28px;margin:18px 0 12px">Make technique easier to explain.</h3><p>Explore visual checkpoints and targeted drills as a complement to your coaching. Ask about planned 10-seat academy packs.</p><div class="actions"><button class="btn ghost" data-beta data-role="Coach / Academy">Request coach access</button></div></article>
+      <article class="card rv"><span class="label"><b>For players</b></span><h3 style="font-size:28px;margin:18px 0 12px">Make every practice session count.</h3><p>Use swing feedback between lessons to focus your next session and discuss technique with your coach.</p><div class="actions"><a class="btn" href="https://play.google.com/store/apps/details?id=app.rork.irdmg9n5cqrabs9e889wg" target="_blank" rel="noopener">Download on Google Play</a></div></article>
+      <article class="card rv"><span class="label"><b>For coaches &amp; academies</b></span><h3 style="font-size:28px;margin:18px 0 12px">Make technique easier to explain.</h3><p>Explore visual checkpoints and targeted drills as a complement to your coaching. Ask about 10-seat academy packs.</p><div class="actions"><button class="btn ghost" data-beta data-role="Coach / Academy">Partner with us</button></div></article>
     </div>
   </div>
 </section>
@@ -445,18 +505,18 @@ input:focus,select:focus{outline:0;border-color:var(--accent)}
 <section class="section" id="pricing">
   <div class="wrap">
     <div class="head split rv">
-      <div><span class="label"><b>06</b> / Planned pricing</span><h2 style="margin-top:18px">Train on<br><span class="accent">your terms.</span></h2></div>
-      <p>Indicative launch plans. No payment is collected on this website. Eligibility and trial terms will be confirmed at release.</p>
+      <div><span class="label"><b>06</b> / Pricing</span><h2 style="margin-top:18px">Train on<br><span class="accent">your terms.</span></h2></div>
+      <p>Download the app free. Choose a Pro plan inside RacketAI and confirm the price and any trial offer in Google Play.</p>
     </div>
     <div class="seg rv" role="group" aria-label="Pricing currency" style="margin-bottom:32px">
       <button id="inr" aria-pressed="true">India · INR</button><button id="usd" aria-pressed="false">Global · USD</button>
     </div>
     <div class="grid3">
-      <article class="card price-card rv"><h3>Starter</h3><p>Try the basics.</p><div class="price"><span id="free">₹0</span><small> / forever</small></div><p class="micro">&nbsp;</p><ul><li>1 swing scan per day</li><li>Overall swing score</li><li>Primary technique feedback</li></ul><button class="btn ghost block" data-beta data-plan="Starter">Request free beta</button></article>
-      <article class="card price-card featured rv"><span class="badge">Best value · 7-day free trial</span><h3>Pro Annual</h3><p>Everything, all year.</p><div class="price"><span id="annual">₹4,999</span><small> / year</small></div><p class="micro accent" id="saving">Approx. ₹417/month · Save 54%</p><ul><li><strong class="accent">7-day free trial included</strong></li><li>Unlimited tennis &amp; padel scans</li><li>Four-phase angle metrics</li><li>Targeted drills</li><li>Separate sport logs</li></ul><button class="btn block" data-beta data-plan="Pro Annual">Request Pro beta</button></article>
-      <article class="card price-card rv"><h3>Pro Monthly</h3><p>Flexible access.</p><div class="price"><span id="monthly">₹899</span><small> / month</small></div><p class="micro">&nbsp;</p><ul><li>All planned Pro features</li><li>Monthly billing</li><li>Cancel anytime, subject to store terms</li></ul><button class="btn ghost block" data-beta data-plan="Pro Monthly">Request monthly access</button></article>
+      <article class="card price-card rv"><h3>Starter</h3><p>Try the basics.</p><div class="price"><span id="free">₹0</span><small> / forever</small></div><p class="micro">&nbsp;</p><ul><li>1 swing scan per day</li><li>Overall swing score</li><li>Primary technique feedback</li></ul><a class="btn ghost block" href="https://play.google.com/store/apps/details?id=app.rork.irdmg9n5cqrabs9e889wg" target="_blank" rel="noopener">Get it on Google Play</a></article>
+      <article class="card price-card featured rv"><span class="badge">Best annual value</span><h3>Pro Annual</h3><p>Everything, all year.</p><div class="price"><span id="annual">₹4,999</span><small> / year</small></div><p class="micro accent" id="saving">Approx. ₹417/month · Save 54%</p><ul><li>7-day trial for eligible users</li><li>Unlimited tennis &amp; padel scans</li><li>Four-phase angle metrics</li><li>Targeted drills</li><li>Separate sport logs</li></ul><a class="btn block" href="https://play.google.com/store/apps/details?id=app.rork.irdmg9n5cqrabs9e889wg" target="_blank" rel="noopener">Get the app for Pro</a></article>
+      <article class="card price-card rv"><h3>Pro Monthly</h3><p>Flexible access.</p><div class="price"><span id="monthly">₹899</span><small> / month</small></div><p class="micro">&nbsp;</p><ul><li>All Pro features</li><li>Monthly billing</li><li>Cancel anytime, subject to store terms</li></ul><a class="btn ghost block" href="https://play.google.com/store/apps/details?id=app.rork.irdmg9n5cqrabs9e889wg" target="_blank" rel="noopener">Get the app for Pro</a></article>
     </div>
-    <p class="note">Planned 7-day Pro Annual trial for eligible users. Academy packs: contact us for details.</p>
+    <p class="note">Annual savings compare one year with 12 monthly payments. Prices and trial eligibility may vary by region. <a href="#coaches" class="accent">Ask about academy packs ↑</a></p>
   </div>
 </section>
 
@@ -464,23 +524,23 @@ input:focus,select:focus{outline:0;border-color:var(--accent)}
   <div class="wrap faq">
     <div class="head rv"><span class="label"><b>07</b> / FAQ</span><h2>Good<br><span class="accent">questions.</span></h2><p>Still curious? <a href="mailto:khanshabaz256@gmail.com" style="color:var(--text);text-decoration:underline">Email the team.</a></p></div>
     <div class="rv">
-      <details open><summary>Can I analyze a video on this website?</summary><p>No. This website is a pre-launch landing page with an illustrative sample report. The Android app is the intended analysis experience.</p></details>
-      <details><summary>Do my videos get uploaded to the cloud?</summary><p>The Android app is designed for local video analysis. The website does not collect swing videos. Final privacy details will be confirmed before release.</p></details>
-      <details><summary>Does tracking work behind fences or on busy courts?</summary><p>Primary-player tracking is designed for real courts, but occlusion, lighting and camera placement can affect accuracy. These conditions should be validated during beta.</p></details>
+      <details open><summary>Can I analyze a video on this website?</summary><p>The sample report above is illustrative — download RacketAI on Google Play to analyze your own Tennis and Padel videos on-device.</p></details>
+      <details><summary>Do my videos get uploaded to the cloud?</summary><p>The Android app processes your videos 100% locally on your device — swing clips are never uploaded to our servers. This website also never collects swing videos.</p></details>
+      <details><summary>Does tracking work behind fences or on busy courts?</summary><p>Primary-player tracking is designed for real courts, though steep camera angles, lighting, and obstructions can affect accuracy. Side-on filming produces the most reliable metrics.</p></details>
       <details><summary>How is padel analysis different from tennis?</summary><p>Padel and tennis use different movement patterns and shot-specific cues. No single joint angle is universally correct; feedback depends on the stroke and context.</p></details>
       <details><summary>When is iPhone support coming?</summary><p>Android is the initial focus. iOS is planned, with no confirmed release date.</p></details>
       <details><summary>Does RacketAI replace a coach?</summary><p>No. It is an AI-assisted training companion. Estimates and drills are not a substitute for qualified coaching or medical advice.</p></details>
-      <details><summary>How do I join the beta?</summary><p>Complete the early-access form, then send the prepared message via email or WhatsApp. Your request is only delivered after you send it through your chosen service.</p></details>
+      <details><summary>Where can I download RacketAI?</summary><p>RacketAI is live on Google Play for Android. <a href="https://play.google.com/store/apps/details?id=app.rork.irdmg9n5cqrabs9e889wg" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline">Download it here</a> to start analyzing your swings for free.</p></details>
     </div>
   </div>
 </section>
 
 <section class="cta">
   <div class="wrap rv">
-    <span class="label"><b>Early access</b> / Android</span>
+    <span class="label"><b>Now live</b> / Android</span>
     <h2>Make your next<br>swing <span class="accent">count.</span></h2>
-    <p>Help shape the future of tennis and padel swing analysis.</p>
-    <button class="btn" data-beta>Join the RacketAI beta <span class="arr" aria-hidden="true">↗</span></button>
+    <p>Start with one free scan a day. All you need is your Android phone and a short clip.</p>
+    <a class="play-badge" href="https://play.google.com/store/apps/details?id=app.rork.irdmg9n5cqrabs9e889wg" target="_blank" rel="noopener" aria-label="Download RacketAI on Google Play" style="padding:12px 24px"><svg class="play-ico" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="flex:0 0 auto"><path fill="#00E676" d="M3.6 2.1c-.3.3-.5.8-.5 1.4v17c0 .6.2 1.1.5 1.4l.1.1 9.5-9.5v-.2L3.7 2.0l-.1.1z"/><path fill="#FFD600" d="M16.4 15.6l-3.2-3.2v-.2l3.2-3.2.1.1 3.8 2.1c1.1.6 1.1 1.6 0 2.2l-3.8 2.2h-.1z"/><path fill="#FF3D00" d="M16.5 15.5L13.2 12.2 3.6 21.8c.4.4 1 .4 1.7.1l11.2-6.4z"/><path fill="#00B0FF" d="M16.5 8.9L5.3 2.5c-.7-.4-1.3-.3-1.7.1l9.6 9.6 3.3-3.3z"/></svg><span class="pb-txt"><span class="pb-top">Download on</span><span class="pb-main">Google Play</span></span></a>
     <p class="label" style="margin:36px auto 0">Record. Analyze. Improve. Repeat.</p>
   </div>
 </section>
@@ -488,16 +548,18 @@ input:focus,select:focus{outline:0;border-color:var(--accent)}
 
 <footer>
   <div class="wrap foot">
-    <div><a href="#top" class="brand" aria-label="RacketAI home"><svg aria-hidden="true"><use href="#logo"/></svg><span>Racket<span class="accent">AI</span></span></a><p>Built in Mysuru, India · Pre-launch beta</p></div>
-    <div class="foot-links"><a href="mailto:khanshabaz256@gmail.com">Email support</a><a href="https://wa.me/918310625609" target="_blank" rel="noopener">WhatsApp</a><button data-legal="privacy">Privacy</button><button data-legal="terms">Terms</button></div>
+    <div><a href="#top" class="brand" aria-label="RacketAI home"><svg aria-hidden="true"><use href="#logo"/></svg><span>Racket<span class="accent">AI</span></span></a><p>&copy; 2026 RacketAI. All rights reserved.</p></div>
+    <div class="foot-links"><a href="https://play.google.com/store/apps/details?id=app.rork.irdmg9n5cqrabs9e889wg" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px"><svg class="play-ico" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" style="flex:0 0 auto"><path fill="#00E676" d="M3.6 2.1c-.3.3-.5.8-.5 1.4v17c0 .6.2 1.1.5 1.4l.1.1 9.5-9.5v-.2L3.7 2.0l-.1.1z"/><path fill="#FFD600" d="M16.4 15.6l-3.2-3.2v-.2l3.2-3.2.1.1 3.8 2.1c1.1.6 1.1 1.6 0 2.2l-3.8 2.2h-.1z"/><path fill="#FF3D00" d="M16.5 15.5L13.2 12.2 3.6 21.8c.4.4 1 .4 1.7.1l11.2-6.4z"/><path fill="#00B0FF" d="M16.5 8.9L5.3 2.5c-.7-.4-1.3-.3-1.7.1l9.6 9.6 3.3-3.3z"/></svg><span>Google Play</span></a><a href="mailto:khanshabaz256@gmail.com">Email support</a><a href="https://wa.me/918310625609" target="_blank" rel="noopener">WhatsApp</a><button data-legal="privacy">Privacy</button><button data-legal="terms">Terms</button></div>
   </div>
 </footer>
 
+<dialog id="qr" aria-labelledby="qrtitle"><button class="close" data-close aria-label="Close">×</button><h3 id="qrtitle">Get RacketAI on Android</h3><p>Scan with your phone camera to open Google Play.</p><svg role="img" aria-label="Scan to open RacketAI on Google Play" viewBox="-4 -4 45 45" style="background:white;display:block;width:min(100%,294px);margin:24px auto" shape-rendering="crispEdges"><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM12 0h1v1h-1zM14 0h1v1h-1zM15 0h1v1h-1zM18 0h1v1h-1zM21 0h1v1h-1zM23 0h1v1h-1zM25 0h1v1h-1zM28 0h1v1h-1zM30 0h1v1h-1zM31 0h1v1h-1zM32 0h1v1h-1zM33 0h1v1h-1zM34 0h1v1h-1zM35 0h1v1h-1zM36 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM10 1h1v1h-1zM14 1h1v1h-1zM21 1h1v1h-1zM23 1h1v1h-1zM24 1h1v1h-1zM25 1h1v1h-1zM30 1h1v1h-1zM36 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM9 2h1v1h-1zM10 2h1v1h-1zM14 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM25 2h1v1h-1zM26 2h1v1h-1zM30 2h1v1h-1zM32 2h1v1h-1zM33 2h1v1h-1zM34 2h1v1h-1zM36 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM8 3h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM13 3h1v1h-1zM15 3h1v1h-1zM16 3h1v1h-1zM17 3h1v1h-1zM18 3h1v1h-1zM20 3h1v1h-1zM22 3h1v1h-1zM25 3h1v1h-1zM26 3h1v1h-1zM27 3h1v1h-1zM30 3h1v1h-1zM32 3h1v1h-1zM33 3h1v1h-1zM34 3h1v1h-1zM36 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM13 4h1v1h-1zM14 4h1v1h-1zM15 4h1v1h-1zM16 4h1v1h-1zM19 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM27 4h1v1h-1zM28 4h1v1h-1zM30 4h1v1h-1zM32 4h1v1h-1zM33 4h1v1h-1zM34 4h1v1h-1zM36 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM17 5h1v1h-1zM18 5h1v1h-1zM19 5h1v1h-1zM21 5h1v1h-1zM22 5h1v1h-1zM24 5h1v1h-1zM25 5h1v1h-1zM26 5h1v1h-1zM30 5h1v1h-1zM36 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h1v1h-1zM28 6h1v1h-1zM30 6h1v1h-1zM31 6h1v1h-1zM32 6h1v1h-1zM33 6h1v1h-1zM34 6h1v1h-1zM35 6h1v1h-1zM36 6h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM11 7h1v1h-1zM13 7h1v1h-1zM14 7h1v1h-1zM15 7h1v1h-1zM16 7h1v1h-1zM20 7h1v1h-1zM24 7h1v1h-1zM27 7h1v1h-1zM28 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM13 8h1v1h-1zM14 8h1v1h-1zM18 8h1v1h-1zM19 8h1v1h-1zM21 8h1v1h-1zM23 8h1v1h-1zM26 8h1v1h-1zM27 8h1v1h-1zM28 8h1v1h-1zM30 8h1v1h-1zM33 8h1v1h-1zM35 8h1v1h-1zM36 8h1v1h-1zM0 9h1v1h-1zM1 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM11 9h1v1h-1zM12 9h1v1h-1zM15 9h1v1h-1zM17 9h1v1h-1zM18 9h1v1h-1zM19 9h1v1h-1zM20 9h1v1h-1zM21 9h1v1h-1zM22 9h1v1h-1zM23 9h1v1h-1zM28 9h1v1h-1zM31 9h1v1h-1zM35 9h1v1h-1zM1 10h1v1h-1zM2 10h1v1h-1zM3 10h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM9 10h1v1h-1zM12 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM22 10h1v1h-1zM23 10h1v1h-1zM25 10h1v1h-1zM29 10h1v1h-1zM4 11h1v1h-1zM5 11h1v1h-1zM10 11h1v1h-1zM11 11h1v1h-1zM12 11h1v1h-1zM13 11h1v1h-1zM14 11h1v1h-1zM16 11h1v1h-1zM18 11h1v1h-1zM20 11h1v1h-1zM22 11h1v1h-1zM23 11h1v1h-1zM25 11h1v1h-1zM26 11h1v1h-1zM27 11h1v1h-1zM28 11h1v1h-1zM31 11h1v1h-1zM34 11h1v1h-1zM0 12h1v1h-1zM2 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM10 12h1v1h-1zM12 12h1v1h-1zM13 12h1v1h-1zM14 12h1v1h-1zM15 12h1v1h-1zM16 12h1v1h-1zM17 12h1v1h-1zM20 12h1v1h-1zM22 12h1v1h-1zM24 12h1v1h-1zM25 12h1v1h-1zM26 12h1v1h-1zM27 12h1v1h-1zM29 12h1v1h-1zM30 12h1v1h-1zM31 12h1v1h-1zM32 12h1v1h-1zM34 12h1v1h-1zM35 12h1v1h-1zM36 12h1v1h-1zM0 13h1v1h-1zM9 13h1v1h-1zM10 13h1v1h-1zM11 13h1v1h-1zM13 13h1v1h-1zM14 13h1v1h-1zM15 13h1v1h-1zM16 13h1v1h-1zM17 13h1v1h-1zM19 13h1v1h-1zM26 13h1v1h-1zM27 13h1v1h-1zM28 13h1v1h-1zM29 13h1v1h-1zM30 13h1v1h-1zM31 13h1v1h-1zM32 13h1v1h-1zM33 13h1v1h-1zM35 13h1v1h-1zM36 13h1v1h-1zM0 14h1v1h-1zM2 14h1v1h-1zM3 14h1v1h-1zM6 14h1v1h-1zM7 14h1v1h-1zM8 14h1v1h-1zM9 14h1v1h-1zM12 14h1v1h-1zM13 14h1v1h-1zM16 14h1v1h-1zM19 14h1v1h-1zM21 14h1v1h-1zM22 14h1v1h-1zM24 14h1v1h-1zM26 14h1v1h-1zM29 14h1v1h-1zM30 14h1v1h-1zM32 14h1v1h-1zM34 14h1v1h-1zM35 14h1v1h-1zM0 15h1v1h-1zM3 15h1v1h-1zM5 15h1v1h-1zM7 15h1v1h-1zM8 15h1v1h-1zM9 15h1v1h-1zM10 15h1v1h-1zM11 15h1v1h-1zM12 15h1v1h-1zM14 15h1v1h-1zM15 15h1v1h-1zM16 15h1v1h-1zM21 15h1v1h-1zM22 15h1v1h-1zM26 15h1v1h-1zM28 15h1v1h-1zM29 15h1v1h-1zM31 15h1v1h-1zM32 15h1v1h-1zM35 15h1v1h-1zM36 15h1v1h-1zM0 16h1v1h-1zM4 16h1v1h-1zM5 16h1v1h-1zM6 16h1v1h-1zM8 16h1v1h-1zM9 16h1v1h-1zM10 16h1v1h-1zM14 16h1v1h-1zM15 16h1v1h-1zM17 16h1v1h-1zM21 16h1v1h-1zM24 16h1v1h-1zM25 16h1v1h-1zM26 16h1v1h-1zM28 16h1v1h-1zM31 16h1v1h-1zM33 16h1v1h-1zM34 16h1v1h-1zM35 16h1v1h-1zM36 16h1v1h-1zM5 17h1v1h-1zM7 17h1v1h-1zM8 17h1v1h-1zM9 17h1v1h-1zM10 17h1v1h-1zM11 17h1v1h-1zM12 17h1v1h-1zM18 17h1v1h-1zM20 17h1v1h-1zM21 17h1v1h-1zM23 17h1v1h-1zM24 17h1v1h-1zM26 17h1v1h-1zM27 17h1v1h-1zM29 17h1v1h-1zM30 17h1v1h-1zM33 17h1v1h-1zM35 17h1v1h-1zM36 17h1v1h-1zM0 18h1v1h-1zM1 18h1v1h-1zM2 18h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM10 18h1v1h-1zM12 18h1v1h-1zM20 18h1v1h-1zM22 18h1v1h-1zM26 18h1v1h-1zM27 18h1v1h-1zM28 18h1v1h-1zM29 18h1v1h-1zM32 18h1v1h-1zM35 18h1v1h-1zM36 18h1v1h-1zM0 19h1v1h-1zM1 19h1v1h-1zM2 19h1v1h-1zM3 19h1v1h-1zM8 19h1v1h-1zM9 19h1v1h-1zM10 19h1v1h-1zM12 19h1v1h-1zM14 19h1v1h-1zM15 19h1v1h-1zM16 19h1v1h-1zM17 19h1v1h-1zM20 19h1v1h-1zM22 19h1v1h-1zM23 19h1v1h-1zM26 19h1v1h-1zM29 19h1v1h-1zM31 19h1v1h-1zM33 19h1v1h-1zM35 19h1v1h-1zM1 20h1v1h-1zM4 20h1v1h-1zM6 20h1v1h-1zM10 20h1v1h-1zM11 20h1v1h-1zM12 20h1v1h-1zM14 20h1v1h-1zM15 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM20 20h1v1h-1zM21 20h1v1h-1zM26 20h1v1h-1zM27 20h1v1h-1zM28 20h1v1h-1zM29 20h1v1h-1zM31 20h1v1h-1zM32 20h1v1h-1zM36 20h1v1h-1zM1 21h1v1h-1zM2 21h1v1h-1zM3 21h1v1h-1zM5 21h1v1h-1zM9 21h1v1h-1zM10 21h1v1h-1zM12 21h1v1h-1zM14 21h1v1h-1zM16 21h1v1h-1zM17 21h1v1h-1zM18 21h1v1h-1zM19 21h1v1h-1zM20 21h1v1h-1zM22 21h1v1h-1zM23 21h1v1h-1zM25 21h1v1h-1zM28 21h1v1h-1zM33 21h1v1h-1zM4 22h1v1h-1zM6 22h1v1h-1zM9 22h1v1h-1zM11 22h1v1h-1zM13 22h1v1h-1zM14 22h1v1h-1zM16 22h1v1h-1zM18 22h1v1h-1zM23 22h1v1h-1zM24 22h1v1h-1zM26 22h1v1h-1zM29 22h1v1h-1zM31 22h1v1h-1zM1 23h1v1h-1zM3 23h1v1h-1zM4 23h1v1h-1zM5 23h1v1h-1zM8 23h1v1h-1zM9 23h1v1h-1zM10 23h1v1h-1zM13 23h1v1h-1zM16 23h1v1h-1zM17 23h1v1h-1zM19 23h1v1h-1zM23 23h1v1h-1zM24 23h1v1h-1zM25 23h1v1h-1zM26 23h1v1h-1zM27 23h1v1h-1zM30 23h1v1h-1zM32 23h1v1h-1zM33 23h1v1h-1zM34 23h1v1h-1zM35 23h1v1h-1zM36 23h1v1h-1zM1 24h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM6 24h1v1h-1zM9 24h1v1h-1zM10 24h1v1h-1zM12 24h1v1h-1zM16 24h1v1h-1zM20 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM25 24h1v1h-1zM26 24h1v1h-1zM29 24h1v1h-1zM30 24h1v1h-1zM32 24h1v1h-1zM34 24h1v1h-1zM35 24h1v1h-1zM2 25h1v1h-1zM3 25h1v1h-1zM4 25h1v1h-1zM8 25h1v1h-1zM10 25h1v1h-1zM11 25h1v1h-1zM13 25h1v1h-1zM17 25h1v1h-1zM19 25h1v1h-1zM20 25h1v1h-1zM24 25h1v1h-1zM26 25h1v1h-1zM27 25h1v1h-1zM28 25h1v1h-1zM29 25h1v1h-1zM30 25h1v1h-1zM32 25h1v1h-1zM35 25h1v1h-1zM36 25h1v1h-1zM1 26h1v1h-1zM2 26h1v1h-1zM3 26h1v1h-1zM4 26h1v1h-1zM6 26h1v1h-1zM7 26h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM11 26h1v1h-1zM12 26h1v1h-1zM18 26h1v1h-1zM19 26h1v1h-1zM21 26h1v1h-1zM22 26h1v1h-1zM24 26h1v1h-1zM25 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM31 26h1v1h-1zM33 26h1v1h-1zM34 26h1v1h-1zM35 26h1v1h-1zM0 27h1v1h-1zM2 27h1v1h-1zM3 27h1v1h-1zM7 27h1v1h-1zM8 27h1v1h-1zM9 27h1v1h-1zM10 27h1v1h-1zM15 27h1v1h-1zM21 27h1v1h-1zM23 27h1v1h-1zM24 27h1v1h-1zM26 27h1v1h-1zM28 27h1v1h-1zM29 27h1v1h-1zM30 27h1v1h-1zM36 27h1v1h-1zM3 28h1v1h-1zM4 28h1v1h-1zM5 28h1v1h-1zM6 28h1v1h-1zM9 28h1v1h-1zM10 28h1v1h-1zM11 28h1v1h-1zM12 28h1v1h-1zM13 28h1v1h-1zM18 28h1v1h-1zM19 28h1v1h-1zM20 28h1v1h-1zM21 28h1v1h-1zM22 28h1v1h-1zM23 28h1v1h-1zM25 28h1v1h-1zM26 28h1v1h-1zM27 28h1v1h-1zM28 28h1v1h-1zM29 28h1v1h-1zM30 28h1v1h-1zM31 28h1v1h-1zM32 28h1v1h-1zM33 28h1v1h-1zM34 28h1v1h-1zM36 28h1v1h-1zM8 29h1v1h-1zM10 29h1v1h-1zM12 29h1v1h-1zM15 29h1v1h-1zM18 29h1v1h-1zM20 29h1v1h-1zM22 29h1v1h-1zM23 29h1v1h-1zM24 29h1v1h-1zM28 29h1v1h-1zM32 29h1v1h-1zM34 29h1v1h-1zM35 29h1v1h-1zM36 29h1v1h-1zM0 30h1v1h-1zM1 30h1v1h-1zM2 30h1v1h-1zM3 30h1v1h-1zM4 30h1v1h-1zM5 30h1v1h-1zM6 30h1v1h-1zM8 30h1v1h-1zM9 30h1v1h-1zM10 30h1v1h-1zM14 30h1v1h-1zM15 30h1v1h-1zM16 30h1v1h-1zM18 30h1v1h-1zM20 30h1v1h-1zM21 30h1v1h-1zM22 30h1v1h-1zM25 30h1v1h-1zM26 30h1v1h-1zM28 30h1v1h-1zM30 30h1v1h-1zM32 30h1v1h-1zM34 30h1v1h-1zM36 30h1v1h-1zM0 31h1v1h-1zM6 31h1v1h-1zM8 31h1v1h-1zM17 31h1v1h-1zM18 31h1v1h-1zM19 31h1v1h-1zM22 31h1v1h-1zM26 31h1v1h-1zM28 31h1v1h-1zM32 31h1v1h-1zM36 31h1v1h-1zM0 32h1v1h-1zM2 32h1v1h-1zM3 32h1v1h-1zM4 32h1v1h-1zM6 32h1v1h-1zM9 32h1v1h-1zM10 32h1v1h-1zM11 32h1v1h-1zM13 32h1v1h-1zM14 32h1v1h-1zM16 32h1v1h-1zM20 32h1v1h-1zM21 32h1v1h-1zM22 32h1v1h-1zM28 32h1v1h-1zM29 32h1v1h-1zM30 32h1v1h-1zM31 32h1v1h-1zM32 32h1v1h-1zM33 32h1v1h-1zM0 33h1v1h-1zM2 33h1v1h-1zM3 33h1v1h-1zM4 33h1v1h-1zM6 33h1v1h-1zM8 33h1v1h-1zM10 33h1v1h-1zM11 33h1v1h-1zM12 33h1v1h-1zM15 33h1v1h-1zM16 33h1v1h-1zM19 33h1v1h-1zM21 33h1v1h-1zM22 33h1v1h-1zM23 33h1v1h-1zM25 33h1v1h-1zM26 33h1v1h-1zM29 33h1v1h-1zM30 33h1v1h-1zM32 33h1v1h-1zM33 33h1v1h-1zM36 33h1v1h-1zM0 34h1v1h-1zM2 34h1v1h-1zM3 34h1v1h-1zM4 34h1v1h-1zM6 34h1v1h-1zM8 34h1v1h-1zM11 34h1v1h-1zM13 34h1v1h-1zM15 34h1v1h-1zM17 34h1v1h-1zM18 34h1v1h-1zM20 34h1v1h-1zM22 34h1v1h-1zM23 34h1v1h-1zM24 34h1v1h-1zM25 34h1v1h-1zM28 34h1v1h-1zM30 34h1v1h-1zM32 34h1v1h-1zM0 35h1v1h-1zM6 35h1v1h-1zM9 35h1v1h-1zM11 35h1v1h-1zM12 35h1v1h-1zM14 35h1v1h-1zM15 35h1v1h-1zM19 35h1v1h-1zM24 35h1v1h-1zM25 35h1v1h-1zM30 35h1v1h-1zM31 35h1v1h-1zM32 35h1v1h-1zM33 35h1v1h-1zM34 35h1v1h-1zM0 36h1v1h-1zM1 36h1v1h-1zM2 36h1v1h-1zM3 36h1v1h-1zM4 36h1v1h-1zM5 36h1v1h-1zM6 36h1v1h-1zM8 36h1v1h-1zM11 36h1v1h-1zM12 36h1v1h-1zM17 36h1v1h-1zM19 36h1v1h-1zM24 36h1v1h-1zM25 36h1v1h-1zM26 36h1v1h-1zM27 36h1v1h-1zM29 36h1v1h-1zM32 36h1v1h-1zM34 36h1v1h-1zM35 36h1v1h-1zM36 36h1v1h-1z"/></svg>
+<a class="btn block" href="https://play.google.com/store/apps/details?id=app.rork.irdmg9n5cqrabs9e889wg" target="_blank" rel="noopener">Open Google Play ↗</a></dialog>
 <dialog id="beta" aria-labelledby="betaTitle">
   <button class="close" aria-label="Close" data-close>×</button>
-  <span class="label"><b>Early access</b></span>
-  <h3 id="betaTitle">Join the Android beta.</h3>
-  <p>Tell us a little about yourself. Send your request directly to the RacketAI team.</p>
+  <span class="label"><b>Coach &amp; Academy Inquiries</b></span>
+  <h3 id="betaTitle">Partner with RacketAI.</h3>
+  <p>Interested in 10-seat academy packs or coaching demos? Send a message directly to the RacketAI team.</p>
   <form id="betaForm">
     <div class="field"><label for="name">Your name</label><input id="name" autocomplete="name" required maxlength="100"></div>
     <div class="field"><label for="email">Email address</label><input id="email" type="email" autocomplete="email" required maxlength="180"></div>
@@ -505,8 +567,8 @@ input:focus,select:focus{outline:0;border-color:var(--accent)}
       <div class="field"><label for="role">I am a</label><select id="role"><option>Player</option><option>Coach / Academy</option><option>Other</option></select></div>
       <div class="field"><label for="sport">Sport</label><select id="sport"><option>Tennis</option><option>Padel</option><option>Both</option></select></div>
     </div>
-    <div class="field"><label for="plan">Interested in</label><select id="plan"><option>Beta access</option><option>Starter</option><option>Pro Annual</option><option>Pro Monthly</option></select></div>
-    <label class="consent"><input type="checkbox" id="consent" required><span>I agree to share these details with RacketAI for beta communication.</span></label>
+    <div class="field"><label for="plan">Interested in</label><select id="plan"><option>Academy / Coach Pack</option><option>Starter</option><option>Pro Annual</option><option>Pro Monthly</option></select></div>
+    <label class="consent"><input type="checkbox" id="consent" required><span>I agree to share these details with RacketAI to respond to my inquiry.</span></label>
     <div class="form-actions"><button class="btn" type="submit" value="email">Continue via email</button><button class="btn ghost" type="submit" value="wa">Continue via WhatsApp</button></div>
     <p class="micro" id="formStatus" role="status"></p>
   </form>
@@ -521,8 +583,8 @@ const EMAIL='khanshabaz256@gmail.com',WA='918310625609';
 const IDLE='No information is stored by this page. You must send the prepared message in your email or WhatsApp app.';
 let sport='tennis',phase=2;
 const data={
-  tennis:[['Unit turn & coil','Sample preparation shows shoulder rotation and loaded knees.','0.42'],['Forward drive','Focus on coordinated rotation and forward weight transfer.','1.18'],['Contact & extension','The sample shows an extended hitting arm at contact. Work on consistent contact position.','1.96'],['Balanced follow-through','Finish smoothly and recover your balance.','2.64']],
-  padel:[['Compact preparation','Keep preparation compact for the sample padel stroke.','0.38'],['Controlled drive','Step into the shot with a controlled forward swing.','0.94'],['Controlled contact','The sample shows a bent elbow at contact. Focus on consistent contact in front.','1.48'],['Ready position recovery','Recover quickly and prepare for the next ball.','2.12']]
+  tennis:[['Unit turn & coil','Turn your shoulders as you bend your knees.','0.42'],['Forward drive','Focus on coordinated rotation and forward weight transfer.','1.18'],['Contact & extension','Watch the hitting arm extend as the racket meets the ball.','1.96'],['Balanced follow-through','Finish smoothly and recover your balance.','2.64']],
+  padel:[['Compact preparation','Keep the racket close as you turn.','0.38'],['Controlled drive','Step into the shot with a controlled forward swing.','0.94'],['Controlled contact','Notice the bent elbow and contact in front of the body.','1.48'],['Ready position recovery','Recover quickly and prepare for the next ball.','2.12']]
 };
 const names=['Turn','Drive','Impact','Finish'];
 const arms=[[[210,112],[176,144],[135,116],[270,112],[233,150],[189,131]],[[210,112],[175,146],[145,132],[270,112],[302,154],[350,145]],[[210,112],[175,145],[148,128],[270,112],[320,132],[371,102]],[[210,112],[181,143],[163,126],[270,112],[302,72],[252,51]]];
@@ -531,14 +593,16 @@ function setPhase(i){
   phase=i;
   $$('.phases button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
   const d=data[sport][i],p=sport==='padel';
-  $('feedbackTitle').textContent=d[0];$('feedback').textContent=d[1];
+  $('feedbackTitle').textContent=d[0];$('feedback').textContent=(p?['Check how far the racket travels behind you. A short backswing gives you time to react.','Watch the front foot as the swing starts. Aim for a steady base.','On the next rebound, give yourself space to meet the ball before it reaches your hip.','Check how soon the racket returns in front after the shot.']:['Pause before the forward swing. Look for your shoulders and racket turning together.','Watch the hips start to open as your weight shifts forward.','Compare three forehands from the same camera angle. Look for a repeatable contact point.','Hold the finish briefly. Check whether you can stay balanced without an extra step.'])[i];
   $('time').textContent=names[i]+' · '+d[2]+'s';$('phaseLabel').textContent=names[i].toUpperCase();
+  $('pose').parentNode.setAttribute('aria-label',(p?'Padel':'Tennis')+' forehand, '+names[i]+' phase, sample illustration');
+  $('cue').textContent=d[1];
   const a=arms[i].map(v=>v.slice());
   if(p){a[4][0]-=12;a[5][0]-=36}
   const path=q=>q.map((v,j)=>(j?'L':'M')+v.join(' ')).join(' ');
   const joints=[[210,112],[270,112],[226,202],[278,202],[190,253],[164,301],[310,251],[343,301],...a.slice(1,3),...a.slice(4)];
   $('pose').innerHTML='<circle cx="240" cy="77" r="22"/><path class="bone" d="M210 112L270 112L278 202L226 202Z M226 202L190 253L164 301 M278 202L310 251L343 301 '+path(a.slice(0,3))+' '+path(a.slice(3))+'"/>'
-    +`<g transform="translate(${a[5].join(' ')}) rotate(${[-55,50,36,-65][i]})"><path d="M0 0V-22"/><ellipse cy="-43" rx="${p?15:13}" ry="${p?18:23}"/></g>`
+    +`<g transform="translate(${a[5].join(' ')}) rotate(${[-55,50,36,-65][i]})"><path d="M0 0V-22"/><ellipse cy="-43" rx="${p?16:14}" ry="${p?19:22}" fill="${p?'var(--accent)':'none'}"/>${p?'<path d="M-7 -49h1m6 0h1m6 0h1M-7 -42h1m6 0h1m6 0h1M-7 -35h1m6 0h1m6 0h1" stroke="#071015"/>':'<path d="M-5 -62v38M0 -64v42M5 -62v38M-12 -51h24M-13 -43h26M-12 -35h24" stroke-width="1"/>'}</g>`
     +joints.map(v=>`<circle class="joint" cx="${v[0]}" cy="${v[1]}" r="5"/>`).join('');
 }
 function setSport(v){
@@ -556,15 +620,14 @@ function currency(u){
   $('free').textContent=u?'$0':'₹0';$('annual').textContent=u?'$89.99':'₹4,999';$('monthly').textContent=u?'$14.99':'₹899';
   $('saving').textContent=u?'Approx. $7.50/month · Save 50%':'Approx. ₹417/month · Save 54%';
 }
-function openBeta(role='Player',plan='Beta access'){
-  if(typeof gtag==='function')gtag('event','beta_request_click',{plan:plan,role:role});
-  $('role').value=role;$('plan').value=plan;$('formStatus').textContent=IDLE;beta.showModal();
+function openBeta(role='Coach / Academy',plan='Academy / Coach Pack'){
+  $('sport').value=sport==='padel'?'Padel':'Tennis';$('role').value=role;$('plan').value=plan;$('formStatus').textContent=IDLE;beta.showModal();
 }
 function legal(t){
-  $('legalTitle').textContent=t==='privacy'?'Privacy notice — pre-launch':'Terms — pre-launch';
+  $('legalTitle').textContent=t==='privacy'?'Privacy Policy':'Terms of Use';
   $('legalBody').innerHTML=t==='privacy'
-    ?'<p>This landing page uses Google Analytics to measure aggregate traffic; it does not upload swing videos or store form entries on a server. The early-access form prepares a message on your device; you choose whether to send it through email or WhatsApp.</p><p>When you send a message, your name, email and preferences are shared with the RacketAI team for beta coordination. Email and WhatsApp process messages under their own policies. Contact us to request access or deletion of your submitted details.</p><p>The Android app is designed for on-device swing analysis. A complete app privacy policy will be provided before public release.</p><p>Contact: <a href="mailto:'+EMAIL+'">'+EMAIL+'</a>.</p>'
-    :'<p>This is a pre-launch website. The demo is illustrative and does not analyze videos. Features, availability, pricing and trial terms may change before release.</p><p>RacketAI provides training assistance, not professional medical advice or guaranteed technique assessment. Use feedback alongside qualified coaching where appropriate.</p><p>No purchases are processed on this site. Beta access is subject to availability and confirmation. Final subscription and app terms will be provided at release.</p>';
+    ?'<p>This website uses Google Analytics to measure visits and Google Play link clicks and does not upload swing videos or store form entries. The inquiry form prepares a message on your device; you choose whether to send it through email or WhatsApp.</p><p>In the RacketAI Android app, all video analysis runs 100% locally on your device. Swing videos are never uploaded to our servers. Subscriptions are processed securely via Google Play.</p><p>Contact: <a href="mailto:'+EMAIL+'">'+EMAIL+'</a>.</p>'
+    :'<p>The interactive demo on this page is illustrative. Download RacketAI on Google Play to analyze your own Tennis and Padel videos on-device.</p><p>RacketAI provides AI-assisted training feedback, not professional medical advice. Use feedback alongside qualified coaching where appropriate.</p><p>Subscriptions and free trials are billed and managed directly through Google Play under applicable store terms.</p>';
   legalDialog.showModal();
 }
 
@@ -574,23 +637,25 @@ $$('[data-phase]').forEach(b=>b.addEventListener('click',()=>setPhase(+b.dataset
 $$('[data-try]').forEach(b=>b.addEventListener('click',()=>{setSport(b.dataset.try);$('demo').scrollIntoView()}));
 $$('[data-legal]').forEach(b=>b.addEventListener('click',()=>legal(b.dataset.legal)));
 $$('[data-close]').forEach(b=>b.addEventListener('click',()=>b.closest('dialog').close()));
-$('inr').addEventListener('click',()=>{currency(false);if(typeof gtag==='function')gtag('event','currency_switch',{currency:'INR'})});$('usd').addEventListener('click',()=>{currency(true);if(typeof gtag==='function')gtag('event','currency_switch',{currency:'USD'})});
+$('inr').addEventListener('click',()=>currency(false));$('usd').addEventListener('click',()=>currency(true));
 
 $('betaForm').addEventListener('submit',e=>{
   e.preventDefault();
-  const msg='Hello RacketAI team,\nI would like to request beta access.\nName: '+$('name').value.trim()+'\nEmail: '+$('email').value.trim()+'\nRole: '+$('role').value+'\nSport: '+$('sport').value+'\nPlan: '+$('plan').value;
-  const ch=(e.submitter&&e.submitter.value)==='wa'?'whatsapp':'email';
-  if(typeof gtag==='function')gtag('event','beta_channel_click',{channel:ch,plan:$('plan').value,sport:$('sport').value});
-  if(ch==='whatsapp')window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank','noopener');
-  else window.open('mailto:'+EMAIL+'?subject='+encodeURIComponent('RacketAI beta access')+'&body='+encodeURIComponent(msg),'_self');
-  $('formStatus').textContent='Your message is prepared. Please send it in your chosen app to complete the request. No registration has been confirmed yet.';
+  const msg='Hello RacketAI team,\nI would like to inquire about RacketAI.\nName: '+$('name').value.trim()+'\nEmail: '+$('email').value.trim()+'\nRole: '+$('role').value+'\nSport: '+$('sport').value+'\nPlan: '+$('plan').value;
+  if((e.submitter&&e.submitter.value)==='wa')window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank','noopener');
+  else window.open('mailto:'+EMAIL+'?subject='+encodeURIComponent('RacketAI inquiry')+'&body='+encodeURIComponent(msg),'_self');
+  $('formStatus').textContent='Your message is prepared. Please send it in your chosen app to complete the request. ';
 });
 
 const menuBtn=$('menuBtn'),nav=$('navlinks');
 const closeMenu=()=>{nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false')};
 menuBtn.addEventListener('click',()=>menuBtn.setAttribute('aria-expanded',nav.classList.toggle('open')));
 nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
-[beta,legalDialog].forEach(d=>d.addEventListener('click',e=>{if(e.target===d)d.close()}));
+$('scan').onclick=()=>$('qr').showModal();
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){closeMenu();menuBtn.focus()}});
+document.addEventListener('click',e=>{if(!nav.contains(e.target)&&!menuBtn.contains(e.target))closeMenu()});
+window.addEventListener('resize',()=>{if(innerWidth>=960)closeMenu()});
+[beta,legalDialog,$('qr')].forEach(d=>d.addEventListener('click',e=>{if(e.target===d)d.close()}));
 
 if('IntersectionObserver' in window){
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
